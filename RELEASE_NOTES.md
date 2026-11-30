@@ -1,4 +1,10 @@
-# astrbot_plugin_dynamics_games v0.1.2
+# astrbot_plugin_dynamics_games v0.2.0
+
+## v0.2.0 — 2026-12-01
+
+- **Wave 3 多模态小游戏与生态联动**：新增 AI 传话筒与你画我猜（Pictionary）多模态玩法，接入群间事件总线与群间世界纪念品同步。
+- **Wave 1–2 活动与控制台升级**：新增活动海报渲染、娱乐协同、Steam 监控控制台与分群模块开关，修复快捷指令误触发与 21 点离局边界。
+- **2GB 内存优化与系列同步**：优化 Steam/派对运行时资源占用，同步最新全系列共享资产与 `series_panels.py` Star stub 过滤修复。
 
 ## v0.1.2 — 2026-11-26
 
